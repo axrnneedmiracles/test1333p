@@ -10,7 +10,7 @@ import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 
 export default function Home() {
-  const { userSign, setUserSign, isLoading } = useUserZodiac();
+  const { userSign, setZodiacSign, isLoading } = useUserZodiac();
 
   if (isLoading) {
     return (
@@ -21,7 +21,7 @@ export default function Home() {
   }
 
   if (!userSign) {
-    return <ZodiacSignPicker onSignSet={setUserSign} />;
+    return <ZodiacSignPicker onSignSet={setZodiacSign} />;
   }
 
   return (
