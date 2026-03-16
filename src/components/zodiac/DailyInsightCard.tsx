@@ -57,9 +57,10 @@ export default function DailyInsightCard({ userSign }: DailyInsightCardProps) {
     >
       {/* Card Front */}
       <div className="absolute w-full h-full [backface-visibility:hidden]">
-        <Card className="w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-card to-primary/20 border-primary/30">
-          <Sparkles className="w-20 h-20 text-accent animate-pulse" />
-          <Button onClick={handleReveal} className="mt-8" size="lg">
+        <Card className="glass-teal w-full h-full flex flex-col items-center justify-center border-primary/20 relative overflow-hidden group">
+          <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-transparent to-transparent opacity-50" />
+          <Sparkles className="w-24 h-24 text-primary animate-pulse relative z-10 drop-shadow-[0_0_15px_rgba(0,255,255,0.4)]" />
+          <Button onClick={handleReveal} className="mt-10 relative z-10 bg-primary text-primary-foreground hover:bg-primary/90 shadow-[0_0_20px_rgba(0,255,255,0.3)]" size="lg">
             <Wand2 className="mr-2 h-5 w-5" />
             Reveal My Insight
           </Button>
@@ -68,19 +69,20 @@ export default function DailyInsightCard({ userSign }: DailyInsightCardProps) {
 
       {/* Card Back */}
       <div className="absolute w-full h-full [backface-visibility:hidden] [transform:rotateY(180deg)]">
-        <Card className="w-full h-full flex flex-col items-center justify-center p-6 md:p-8 text-center bg-gradient-to-br from-card to-accent/20 border-accent/30">
+        <Card className="glass w-full h-full flex flex-col items-center justify-center p-8 md:p-10 text-center border-white/10 relative overflow-hidden">
+          <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-transparent via-primary/50 to-transparent" />
           {isLoading ? (
-            <div className="flex flex-col items-center justify-center">
-              <Loader2 className="w-16 h-16 animate-spin text-accent" />
-              <p className="mt-4 text-muted-foreground">The stars are aligning for you...</p>
+            <div className="flex flex-col items-center justify-center relative z-10">
+              <Loader2 className="w-16 h-16 animate-spin text-primary" />
+              <p className="mt-6 text-muted-foreground font-light tracking-wide uppercase text-sm">Synchronizing celestial data...</p>
             </div>
           ) : (
-            <CardContent className="flex flex-col items-center justify-center">
-              <Sparkles className="w-8 h-8 text-accent" />
-              <p className="mt-4 text-lg md:text-xl leading-relaxed text-foreground/90">
-                {insight}
+            <CardContent className="flex flex-col items-center justify-center relative z-10">
+              <Sparkles className="w-10 h-10 text-primary opacity-50" />
+              <p className="mt-6 text-lg md:text-xl leading-relaxed text-foreground/90 font-light italic">
+                "{insight}"
               </p>
-               <Button variant="ghost" size="sm" onClick={() => setIsFlipped(false)} className="mt-8 text-muted-foreground">
+               <Button variant="ghost" size="sm" onClick={() => setIsFlipped(false)} className="mt-10 text-muted-foreground hover:text-primary transition-colors hover:bg-white/5">
                  Close
                </Button>
             </CardContent>
