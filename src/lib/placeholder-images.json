@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "aries-bg",
+      "description": "A fiery red and orange nebula.",
+      "imageUrl": "https://picsum.photos/seed/aries-bg/800/600",
+      "imageHint": "red nebula"
+    },
+    {
+      "id": "taurus-bg",
+      "description": "An earthy green and brown galaxy.",
+      "imageUrl": "https://picsum.photos/seed/taurus-bg/800/600",
+      "imageHint": "green galaxy"
+    },
+    {
+      "id": "gemini-bg",
+      "description": "A swirling galaxy with two bright cores.",
+      "imageUrl": "https://picsum.photos/seed/gemini-bg/800/600",
+      "imageHint": "twin galaxy"
+    },
+    {
+      "id": "cancer-bg",
+      "description": "A silvery nebula resembling water.",
+      "imageUrl": "https://picsum.photos/seed/cancer-bg/800/600",
+      "imageHint": "silver nebula"
+    },
+    {
+      "id": "leo-bg",
+      "description": "A bright, sun-like starburst in a golden nebula.",
+      "imageUrl": "https://picsum.photos/seed/leo-bg/800/600",
+      "imageHint": "gold nebula"
+    },
+    {
+      "id": "virgo-bg",
+      "description": "A calm, structured nebula with soft earthy tones.",
+      "imageUrl": "https://picsum.photos/seed/virgo-bg/800/600",
+      "imageHint": "earthy nebula"
+    },
+    {
+      "id": "libra-bg",
+      "description": "A balanced, symmetrical pink and blue nebula.",
+      "imageUrl": "https://picsum.photos/seed/libra-bg/800/600",
+      "imageHint": "pink nebula"
+    },
+    {
+      "id": "scorpio-bg",
+      "description": "A dark, intense nebula with deep red and purple hues.",
+      "imageUrl": "https://picsum.photos/seed/scorpio-bg/800/600",
+      "imageHint": "dark nebula"
+    },
+    {
+      "id": "sagittarius-bg",
+      "description": "An expansive purple galaxy with a bright arrow-like streak.",
+      "imageUrl": "https://picsum.photos/seed/sagittarius-bg/800/600",
+      "imageHint": "purple galaxy"
+    },
+    {
+      "id": "capricorn-bg",
+      "description": "A structured, mountainous-looking nebula in dark blue and gray.",
+      "imageUrl": "https://picsum.photos/seed/capricorn-bg/800/600",
+      "imageHint": "dark mountains"
+    },
+    {
+      "id": "aquarius-bg",
+      "description": "A vibrant, electric blue nebula with light streaks.",
+      "imageUrl": "https://picsum.photos/seed/aquarius-bg/800/600",
+      "imageHint": "blue nebula"
+    },
+    {
+      "id": "pisces-bg",
+      "description": "A dreamy, ethereal nebula with soft blues, purples, and greens.",
+      "imageUrl": "https://picsum.photos/seed/pisces-bg/800/600",
+      "imageHint": "dreamy nebula"
+    }
+  ]
 }
