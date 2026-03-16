@@ -32,10 +32,15 @@ export default function DailyInsightPage() {
   }
 
   return (
-    <div className="flex-grow flex flex-col items-center justify-center pt-10">
-       <h1 className="text-5xl md:text-6xl font-headline text-center">Your Daily Cosmic Insight</h1>
-       <p className="mt-2 text-lg text-muted-foreground text-center">Tap the card to see what the stars have aligned for you today.</p>
-      <div className="w-full max-w-md h-[30rem] [perspective:1000px] mt-8">
+    <div className="flex-grow flex flex-col items-center justify-center pt-10 px-6">
+       <h1 className="text-5xl md:text-7xl font-headline text-center text-glow tracking-tighter">
+         Cosmic Insight
+       </h1>
+       <p className="mt-4 text-xl text-muted-foreground text-center max-w-lg font-light">
+         Tap the card to sync your consciousness with today's celestial frequency.
+       </p>
+      <div className="w-full max-w-md h-[30rem] [perspective:1000px] mt-12 relative">
+         <div className="absolute inset-0 blur-3xl bg-primary/10 rounded-full -z-10 animate-pulse" />
         <DailyInsightCard userSign={userSign} />
       </div>
     </div>
